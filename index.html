@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="ja">
+<script>document.documentElement.classList.add('js')</script>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>かねしゅん｜医学生ボディビルダー</title>
+<meta name="description" content="医学生ボディビルダー かねしゅんのリンク集。Instagram・YouTube・Threads・TikTok・質問箱と、お仕事のご依頼・お問い合わせ先。">
+<meta name="theme-color" content="#F8F9FA">
+<link rel="canonical" href="https://kaneshun-med.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kaneshun-med.github.io/">
+<meta property="og:image" content="https://kaneshun-med.github.io/ogp.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:title" content="かねしゅん｜医学生ボディビルダー">
+<meta property="og:description" content="心も身体も強い医師を目指して。各種SNSとお問い合わせ先のまとめです。">
+<link rel="icon" href="face.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@600;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Yusei+Magic&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #F8F9FA;
+    --ink: #1F2730;
+    --sub: #5D6773;
+    --line: #D9DEE4;
+    --blue: #00489D;
+    --orange: #FF7A00;
+    --orange-text: #B04E00;
+    --mincho: "Shippori Mincho B1", "Hiragino Mincho ProN", serif;
+    --gothic: "Zen Kaku Gothic New", "Hiragino Sans", sans-serif;
+    --hand: "Yusei Magic", "Zen Kaku Gothic New", sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { -webkit-text-size-adjust: 100%; }
+  html, body { overflow-x: hidden; }
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--gothic);
+    font-size: 15px;
+    line-height: 1.8;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; border-radius: 2px; }
+  .page {
+    max-width: 460px;
+    margin: 0 auto;
+    padding: max(28px, env(safe-area-inset-top)) max(22px, env(safe-area-inset-right)) max(36px, env(safe-area-inset-bottom)) max(22px, env(safe-area-inset-left));
+  }
+
+  /* ── 冒頭：写真と縦書きの名前 ── */
+  .top { display: flex; justify-content: space-between; align-items: baseline; font-size: 12px; color: var(--sub); letter-spacing: .04em; }
+  .hero { display: grid; grid-template-columns: 1fr auto; gap: 14px; margin-top: 22px; align-items: start; }
+  /* アルバム：写真プリントが重なり、上の1枚が数秒ごとに横へめくれる */
+  .album { position: relative; margin: 18px 8px 4px 6px; aspect-ratio: 760 / 960; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+  .print {
+    position: absolute; inset: 0; margin: 0;
+    display: flex; flex-direction: column;
+    background: #fff; padding: 7px 7px 34px;
+    box-shadow: 0 1px 1px rgba(20,30,45,.08), 0 12px 26px -10px rgba(0,40,90,.24);
+    transition: transform .5s cubic-bezier(.3,.7,.2,1), opacity .5s;
+  }
+  .print:nth-last-child(1) { transform: rotate(-2.2deg); }
+  .print:nth-last-child(2) { transform: translate(7px, 5px) rotate(3deg); }
+  .print:nth-last-child(n+3) { transform: translate(-5px, 8px) rotate(-5.5deg); }
+  .print .tape { transition: opacity .3s; }
+  .print:not(:nth-last-child(1)) .tape { opacity: 0; }
+  .print.out { transform: translate(-118%, -2%) rotate(-14deg); opacity: 0; }
+  .print.notrans { transition: none; }
+  .print picture { flex: 1; min-height: 0; display: block; }
+  .print img { display: block; width: 100%; height: 100%; object-fit: cover; background: #111; }
+  .print figcaption { position: absolute; left: 13px; right: 12px; bottom: 6px; display: flex; justify-content: space-between; align-items: baseline; gap: 6px; white-space: nowrap; font-family: var(--hand); font-size: clamp(10.5px, 3.45vw, 14px); color: #3B4652; }
+  .print figcaption small { flex-shrink: 0; font-size: clamp(10px, 2.9vw, 12px); color: #8A939D; }
+  .tape {
+    position: absolute; top: -12px; left: 50%; width: 92px; height: 26px; margin-left: -46px; z-index: 1;
+    background: rgba(255,122,0,.30);
+    transform: rotate(3deg);
+    clip-path: polygon(0 8%, 4% 0, 8% 10%, 12% 0, 88% 0, 92% 9%, 96% 0, 100% 10%, 100% 92%, 96% 100%, 92% 90%, 88% 100%, 12% 100%, 8% 91%, 4% 100%, 0 90%);
+  }
+  .name { display: flex; gap: 10px; padding-top: 2px; }
+  .name h1, .name p { writing-mode: vertical-rl; white-space: nowrap; line-height: 1; }
+  .name h1 { font-family: var(--mincho); font-weight: 800; font-size: 54px; letter-spacing: .12em; color: var(--blue); }
+  .name p { display: flex; flex-direction: column; align-items: center; writing-mode: horizontal-tb; }
+  .name p span { writing-mode: vertical-rl; margin-bottom: -.3em; }
+  .name .x { display: block; flex: none; width: 1.15em; height: 1.15em; margin: .55em 0; overflow: visible; }
+  .name .x path { fill: none; stroke: var(--orange); stroke-width: 2.6; stroke-linecap: round; }
+  .name p { font-size: 13px; font-weight: 500; letter-spacing: .3em; color: var(--sub); margin-top: 8px; }
+
+  .lead { word-break: keep-all; overflow-wrap: anywhere; margin-top: 34px; font-family: var(--mincho); font-weight: 800; font-size: 23px; line-height: 1.5; letter-spacing: .02em; }
+  .hello { margin-top: 14px; color: #3A434D; }
+  /* リードとあいさつの後ろに、うっすら角島大橋（山口県）の写真 */
+  .intro { position: relative; isolation: isolate; }
+  .intro::before {
+    content: ""; position: absolute; z-index: -1; left: -22px; right: -22px; top: -26px; bottom: -20px;
+    background: url(yamaguchi.jpg) center 68% / cover no-repeat;
+    background-image: image-set(url(yamaguchi.webp) type("image/webp"), url(yamaguchi.jpg) type("image/jpeg"));
+    background-size: cover; background-position: center 68%; background-repeat: no-repeat;
+    opacity: .11;
+    -webkit-mask-image: linear-gradient(to bottom, transparent, #000 14%, #000 80%, transparent);
+            mask-image: linear-gradient(to bottom, transparent, #000 14%, #000 80%, transparent);
+  }
+  .greet { font-weight: 500; font-size: min(15px, calc((100vw - 44px) / 24.8)); }
+  .greet span { display: block; white-space: nowrap; }
+  /* 説明文は文節の切れ目（<wbr>）でだけ改行する */
+  .prof li, .place__desc, .outro, .foot p { word-break: keep-all; overflow-wrap: anywhere; }
+  .prof { list-style: none; margin-top: 10px; }
+  .prof li { position: relative; padding-left: 16px; line-height: 1.75; }
+  .prof li + li { margin-top: 4px; }
+  .prof li::before { content: ""; position: absolute; left: 2px; top: .78em; width: 6px; height: 6px; border-radius: 50%; background: var(--blue); }
+  .outro { margin-top: 14px; }
+
+  /* ── 見出し ── */
+  .sec { margin-top: 52px; }
+  .sec h2 { font-family: var(--mincho); font-weight: 800; font-size: 20px; letter-spacing: .04em; color: var(--blue); }
+  .sec h2 + p { margin-top: 4px; font-size: 13px; color: var(--sub); }
+
+  /* ── 発信しているところ ── */
+  .places { list-style: none; margin-top: 14px; border-top: 1px solid var(--ink); }
+  .places li { border-bottom: 1px dashed var(--line); }
+  .places li:last-child { border-bottom: 1px solid var(--ink); }
+  .place { display: grid; grid-template-columns: 38px minmax(0,1fr) 22px; gap: 13px; align-items: center; padding: 15px 2px 15px 0; text-decoration: none; }
+  .place__name { display: inline-flex; align-items: center; gap: 9px; font-weight: 700; font-size: 17px; letter-spacing: .01em; }
+  .place__desc { display: block; margin-top: 2px; font-size: 13.5px; line-height: 1.65; color: #46505B; }
+  .place__go { color: var(--blue); }
+  .place, .work a { position: relative; transition: background-color .3s ease; }
+  .place__name, .place__go, .work b { transition: color .3s ease, transform .3s cubic-bezier(.2,.75,.2,1); }
+  .place::before, .work a::before { content: ""; position: absolute; left: -10px; top: 14px; bottom: 14px; width: 3px; border-radius: 2px; background: var(--orange); transform: scaleY(0); transition: transform .3s cubic-bezier(.2,.75,.2,1); }
+  a.place:hover, a.place:focus-visible, a.place:active, .work a:hover, .work a:focus-visible, .work a:active { background-color: rgba(255,122,0,.07); }
+  a.place:hover .place__name, a.place:focus-visible .place__name, a.place:active .place__name,
+  .work a:hover b, .work a:focus-visible b, .work a:active b { color: var(--orange); }
+  a.place:hover .place__go, a.place:focus-visible .place__go, a.place:active .place__go,
+  .work a:hover .place__go, .work a:focus-visible .place__go, .work a:active .place__go { color: var(--orange); transform: translateX(4px); }
+  a.place:hover::before, a.place:focus-visible::before, a.place:active::before,
+  .work a:hover::before, .work a:focus-visible::before, .work a:active::before { transform: scaleY(1); }
+  .ico { display: block; width: 38px; height: 38px; border-radius: 10px; box-shadow: 0 1px 2px rgba(20,30,45,.18); }
+
+  /* ── お仕事のご依頼 ── */
+  .work { margin-top: 14px; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--ink); }
+  .work .ico { box-shadow: none; }
+  .work a { display: grid; grid-template-columns: 38px minmax(0,1fr) 22px; gap: 13px; align-items: center; padding: 14px 2px 14px 0; text-decoration: none; }
+  .work a + a { border-top: 1px dashed var(--line); }
+  .work b { display: block; font-size: 16px; font-weight: 700; }
+  .work small { display: block; font-size: 13px; color: var(--sub); line-height: 1.6; word-break: break-all; }
+
+  .foot { margin-top: 48px; font-size: 12px; line-height: 1.75; color: var(--sub); }
+  .foot p + p { margin-top: 10px; }
+
+  @media (max-width: 360px) {
+    .page { padding-left: 16px; padding-right: 16px; }
+    .name h1 { font-size: 46px; }
+    .lead { font-size: 21px; }
+    .greet { font-size: min(15px, calc((100vw - 32px) / 24.8)); }
+  }
+
+  /* ── 動き：文字が1字ずつ上から降りてくる／ブロックは上からすっと降りてくる ── */
+  .w { display: inline-block; white-space: nowrap; }
+  .js .ch { display: inline-block; opacity: 0; transform: translateY(-.7em); filter: blur(3px);
+    transition: opacity .55s ease, transform .75s cubic-bezier(.2,.75,.2,1), filter .55s ease;
+    transition-delay: calc(var(--d, 0ms) + var(--i) * 55ms); }
+  .js .is-in .ch, .js .is-in.ch { opacity: 1; transform: none; filter: none; }
+  .js .rv {
+    --dd: calc(var(--d, 0ms) + var(--i, 0) * 110ms);
+    opacity: 0; filter: blur(5px); transform: translateY(-10px);
+    -webkit-mask-image: linear-gradient(to bottom, #000 0 34%, transparent 66% 100%);
+            mask-image: linear-gradient(to bottom, #000 0 34%, transparent 66% 100%);
+    -webkit-mask-size: 100% 300%; mask-size: 100% 300%;
+    -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat;
+    -webkit-mask-position: 0 100%; mask-position: 0 100%;
+    transition: opacity 1s ease var(--dd), filter 1.2s ease var(--dd), transform 1.3s cubic-bezier(.16,.8,.2,1) var(--dd),
+      -webkit-mask-position 1.4s cubic-bezier(.45,.05,.25,1) var(--dd), mask-position 1.4s cubic-bezier(.45,.05,.25,1) var(--dd);
+  }
+  .js .rv.is-in { opacity: 1; filter: none; transform: none; -webkit-mask-position: 0 0; mask-position: 0 0; }
+  .js .lead.rv { transition-duration: 1.4s, 1.7s, 1.8s, 2s, 2s; }
+  /* 箇条書きだけは左から右へヒュンと現れる */
+  .js .prof .rv {
+    transform: translateX(-26px);
+    -webkit-mask-image: linear-gradient(to right, #000 0 34%, transparent 66% 100%);
+            mask-image: linear-gradient(to right, #000 0 34%, transparent 66% 100%);
+    -webkit-mask-size: 300% 100%; mask-size: 300% 100%;
+    -webkit-mask-position: 100% 0; mask-position: 100% 0;
+  }
+  .js .prof .rv.is-in { transform: none; -webkit-mask-position: 0 0; mask-position: 0 0; }
+  /* 出終わったらマスクを外す（ホバーの縦線などが切れないように） */
+  .js .rv.done { -webkit-mask-image: none; mask-image: none; }
+  /* 名前：①「医学生」「ボディビルダー」は先に出しておく → ②×を左上→右下、右上→左下の二画でシュッシュッと描く → ③「かねしゅん」が上から下へ霧が晴れるように儚く現れる */
+  .js .name p { opacity: 0; transition: opacity .7s ease .2s; }
+  .js .name .x path { stroke-dasharray: 18; stroke-dashoffset: 18; transition: stroke-dashoffset .26s cubic-bezier(.6,0,.2,1); }
+  .js .name .x path:first-child { transition-delay: .45s; }
+  .js .name .x path:last-child { transition-delay: .8s; }
+  .js .name h1 {
+    opacity: 0; filter: blur(6px); transform: translateY(-14px);
+    -webkit-mask-image: linear-gradient(to bottom, #000 0 34%, transparent 66% 100%);
+            mask-image: linear-gradient(to bottom, #000 0 34%, transparent 66% 100%);
+    -webkit-mask-size: 100% 300%; mask-size: 100% 300%;
+    -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat;
+    -webkit-mask-position: 0 100%; mask-position: 0 100%;
+    transition: opacity 1.2s ease .95s, filter 1.6s ease .95s, transform 1.8s cubic-bezier(.16,.8,.2,1) .95s,
+      -webkit-mask-position 1.9s cubic-bezier(.45,.05,.25,1) .95s, mask-position 1.9s cubic-bezier(.45,.05,.25,1) .95s;
+  }
+  .js .name.is-in p, .js .name.is-in h1 { opacity: 1; filter: none; transform: none; -webkit-mask-position: 0 0; mask-position: 0 0; }
+  .js .name.is-in .x path { stroke-dashoffset: 0; }
+  .js .album.rv { transform: translateY(-34px) rotate(-3deg); filter: none; -webkit-mask-image: none; mask-image: none; }
+  .js .album.rv.is-in { transform: none; }
+  .sec h2 + p.rv { margin-top: 4px; }
+  @media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; }
+    .js .name .x path { stroke-dashoffset: 0 !important; }
+    .js .ch, .js .rv, .js .name p, .js .name h1 { -webkit-mask-image: none !important; mask-image: none !important; opacity: 1 !important; transform: none !important; filter: none !important; }
+  }
+</style>
+</head>
+<body>
+<main class="page">
+
+  <div class="top"><span>@kaneshun._.medfit</span></div>
+
+  <header class="hero">
+    <!-- 写真を足すときは figure をコピーして増やす（いちばん下に書いた figure が最初に表示される） -->
+    <div class="album rv" id="album" role="group" aria-roledescription="写真アルバム" aria-label="写真アルバム。タップで次の写真">
+      <figure class="print">
+        <span class="tape" aria-hidden="true"></span>
+        <picture><source srcset="p7.webp" type="image/webp"><img src="p7.jpg" width="760" height="899" alt="山口県名産のフグの大きな像の前で力こぶを作るかねしゅん" loading="lazy"></picture>
+        <figcaption>山口県名産のフグと。<small>11 / 11</small></figcaption>
+      </figure>
+      <figure class="print">
+        <span class="tape" aria-hidden="true"></span>
+        <picture><source srcset="p13.webp" type="image/webp"><img src="p13.jpg" width="760" height="899" alt="古い教室の黒板の前で、両腕の力こぶを見せるかねしゅん" loading="lazy"></picture>
+        <figcaption>黒板の前で。<small>10 / 11</small></figcaption>
+      </figure>
+      <figure class="print">
+        <span class="tape" aria-hidden="true"></span>
+        <picture><source srcset="p16.webp" type="image/webp"><img src="p16.jpg" width="760" height="899" alt="タイの有名なアート作品、眠る大きな犬の前で笑うかねしゅん" loading="lazy"></picture>
+        <figcaption>タイの有名なアートの前で。<small>9 / 11</small></figcaption>
+      </figure>
+      <figure class="print">
+        <span class="tape" aria-hidden="true"></span>
+        <picture><source srcset="p10.webp" type="image/webp"><img src="p10.jpg" width="760" height="899" alt="夕焼けの海辺で部活の仲間たちと集まるかねしゅん（ほかの人の顔はモザイク）" loading="lazy"></picture>
+        <figcaption>部活の仲間たちと。<small>8 / 11</small></figcaption>
+      </figure>
+      <figure class="print">
+        <span class="tape" aria-hidden="true"></span>
+        <picture><source srcset="p15.webp" type="image/webp"><img src="p15.jpg" width="760" height="899" alt="萩の明倫学舎の木造の教室で、頬杖をついて窓の外を眺めるかねしゅん" loading="lazy"></picture>
+        <figcaption>萩の明倫学舎で。<small>7 / 11</small></figcaption>
+      </figure>
+      <figure class="print">
+        <span class="tape" aria-hidden="true"></span>
+        <picture><source srcset="p3.webp" type="image/webp"><img src="p3.jpg" width="760" height="899" alt="草むらでしゃがんで猫をなでるかねしゅん" loading="lazy"></picture>
+        <figcaption>猫と。<small>6 / 11</small></figcaption>
+      </figure>
+      <figure class="print">
+        <span class="tape" aria-hidden="true"></span>
+        <picture><source srcset="p11.webp" type="image/webp"><img src="p11.jpg" width="760" height="899" alt="海の見える部屋の窓辺で、白衣で腕を組むかねしゅん" loading="lazy"></picture>
+        <figcaption>海の見える窓辺で。<small>5 / 11</small></figcaption>
+      </figure>
+      <figure class="print">
+        <span class="tape" aria-hidden="true"></span>
+        <picture><source srcset="p12.webp" type="image/webp"><img src="p12.jpg" width="760" height="899" alt="Dr.コトー診療所のロケ地で、白衣姿のまま自分の力こぶに聴診器を当てるかねしゅん" loading="lazy"></picture>
+        <figcaption>Dr.コトー診療所のロケ地で。<small>4 / 11</small></figcaption>
+      </figure>
+      <figure class="print">
+        <span class="tape" aria-hidden="true"></span>
+        <picture><source srcset="p14.webp" type="image/webp"><img src="p14.jpg" width="760" height="899" alt="ボディビル大会のステージで、歯を食いしばってモストマスキュラーのポーズをとるかねしゅん" loading="lazy"></picture>
+        <figcaption>モストマスキュラー。<small>3 / 11</small></figcaption>
+      </figure>
+      <figure class="print">
+        <span class="tape" aria-hidden="true"></span>
+        <picture><source srcset="p8.webp" type="image/webp"><img src="p8.jpg" width="760" height="899" alt="大会のステージで片腕の力こぶを見せるかねしゅん" loading="lazy"></picture>
+        <figcaption>大会当日。<small>2 / 11</small></figcaption>
+      </figure>
+      <figure class="print">
+        <span class="tape" aria-hidden="true"></span>
+        <picture><source srcset="p4.webp" type="image/webp"><img src="p4.jpg" width="760" height="899" alt="角島と角島大橋を背に、白衣で力こぶを作るかねしゅん"></picture>
+        <figcaption>角島を背景に。<small>1 / 11</small></figcaption>
+      </figure>
+    </div>
+    <div class="name">
+      <h1>かねしゅん</h1>
+      <p aria-label="医学生×ボディビルダー"><span>医学生</span><svg class="x" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4 16 16"/><path d="M16 4 4 16"/></svg><span>ボディビルダー</span></p>
+    </div>
+  </header>
+
+  <div class="intro">
+  <p class="lead rv" style="--d:900ms">心も身体も強い<wbr>医師を目指して。</p>
+  <div class="hello">
+    <p class="rv greet" style="--d:1300ms"><span>ご覧いただきありがとうございます。</span><span>山口県で医学生とボディビルダーをやっています、</span><span>かねしゅんと申します。</span></p>
+    <ul class="prof" style="--d:1650ms">
+      <li class="rv">2001年 山口県出身</li>
+      <!-- 6年生になったら「医学部6年生。現在は病院実習と卒業試験・国家試験の勉強に励んでいます」に変える -->
+      <li class="rv">医学部5年生。<wbr>現在は病院実習に<wbr>励んでいます</li>
+      <li class="rv">競技ボディビルダー。<wbr>大会での<wbr>入賞経験があります</li>
+      <li class="rv">将来は地域に根差して<wbr>地元に貢献できる<wbr>医師に<wbr>なりたいと<wbr>思っています</li>
+    </ul>
+    <p class="outro rv" style="--d:2300ms">SNSを通じて<wbr>自分の考えや経験を<wbr>アウトプットすると共に、<wbr>様々な方と<wbr>繋がれたらと<wbr>思っています。</p>
+  </div>
+  </div>
+
+  <section class="sec" aria-labelledby="t-places">
+    <h2 id="t-places" class="rv">各種SNS</h2>
+    <p class="rv">それぞれのSNSで発信しています。</p>
+    <ul class="places">
+      <li class="rv">
+        <a class="place" href="https://www.instagram.com/kaneshun._.medfit/" target="_blank" rel="noopener">
+          <svg class="ico" viewBox="0 0 36 36" aria-hidden="true"><defs><radialGradient id="igg" cx="28%" cy="105%" r="140%"><stop offset="0" stop-color="#FED576"/><stop offset=".26" stop-color="#F47133"/><stop offset=".6" stop-color="#BC3081"/><stop offset="1" stop-color="#4C63D2"/></radialGradient></defs><rect width="36" height="36" rx="10" fill="url(#igg)"/><rect x="9" y="9" width="18" height="18" rx="5.5" fill="none" stroke="#fff" stroke-width="2.2"/><circle cx="18" cy="18" r="4.3" fill="none" stroke="#fff" stroke-width="2.2"/><circle cx="23.3" cy="12.7" r="1.35" fill="#fff"/></svg>
+          <span>
+            <span class="place__name"><span>Instagram</span></span>
+            <span class="place__desc">日々のメインの活動の場です。<br>勉強・実習・筋トレの<wbr>医学生の日常を<wbr>Vlog形式で<wbr>発信したり、<wbr>頂いた質問に<wbr>リールで<wbr>お答えしたりしています。</span>
+          </span>
+          <svg class="place__go" width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M5.5 11.4c3.6-.3 7.4-.2 10.6 0M12.4 7.2c1.4 1.5 2.7 2.8 3.9 4.1-1.2 1.3-2.5 2.6-3.8 3.9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </li>
+      <li class="rv">
+        <a class="place" href="https://www.youtube.com/@kaneshun._.medfit" target="_blank" rel="noopener">
+          <svg class="ico" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#FF0033"/><path d="M14.6 12.4v11.2l9.4-5.6z" fill="#fff"/></svg>
+          <span>
+            <span class="place__name"><span>YouTube</span></span>
+            <span class="place__desc">心からお伝えしたいことや<wbr>有益な情報を、<wbr>長めの動画とトークで<wbr>お届けします。</span>
+          </span>
+          <svg class="place__go" width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M5.5 11.4c3.6-.3 7.4-.2 10.6 0M12.4 7.2c1.4 1.5 2.7 2.8 3.9 4.1-1.2 1.3-2.5 2.6-3.8 3.9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </li>
+      <li class="rv">
+        <a class="place" href="https://www.threads.com/@kaneshun._.medfit" target="_blank" rel="noopener">
+          <svg class="ico" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#000"/><path transform="translate(8.6 8.4) scale(.1)" fill="#fff" d="M141.537 88.9883C140.71 88.5919 139.87 88.2104 139.019 87.8451C137.537 60.5382 122.616 44.905 97.5619 44.745C97.4484 44.7443 97.3355 44.7443 97.222 44.7443C82.2364 44.7443 69.7731 51.1409 62.102 62.7807L75.881 72.2328C81.6116 63.5383 90.6052 61.6848 97.2286 61.6848C97.3051 61.6848 97.3819 61.6848 97.4576 61.6855C105.707 61.7381 111.932 64.1366 115.961 68.814C118.893 72.2193 120.854 76.925 121.825 82.8638C114.511 81.6207 106.601 81.2385 98.145 81.7233C74.3247 83.0954 59.0111 96.9879 60.0396 116.292C60.5615 126.084 65.4397 134.508 73.775 140.011C80.8224 144.663 89.899 146.938 99.3323 146.423C111.79 145.74 121.563 140.987 128.381 132.296C133.559 125.696 136.834 117.143 138.28 106.366C144.217 109.949 148.617 114.664 151.047 120.332C155.179 129.967 155.42 145.8 142.501 158.708C131.182 170.016 117.576 174.908 97.0135 175.059C74.2042 174.89 56.9538 167.575 45.7381 153.317C35.2355 139.966 29.8077 120.682 29.6052 96C29.8077 71.3178 35.2355 52.0336 45.7381 38.6827C56.9538 24.4249 74.2039 17.11 97.0132 16.9405C119.988 17.1113 137.539 24.4614 149.184 38.788C154.894 45.8136 159.199 54.6488 162.037 64.9503L178.184 60.6422C174.744 47.9622 169.331 37.0357 161.965 27.974C147.036 9.60668 125.202 0.195148 97.0695 0H96.9569C68.8816 0.19447 47.2921 9.6418 32.7883 28.0793C19.8819 44.4864 13.2244 67.3157 13.0007 95.9325L13 96L13.0007 96.0675C13.2244 124.684 19.8819 147.514 32.7883 163.921C47.2921 182.358 68.8816 191.806 96.9569 192H97.0695C122.03 191.827 139.624 185.292 154.118 170.811C173.081 151.866 172.51 128.119 166.26 113.541C161.776 103.087 153.227 94.5962 141.537 88.9883ZM98.4405 129.507C88.0005 130.095 77.1544 125.409 76.6196 115.372C76.2232 107.93 81.9158 99.626 99.0812 98.6368C101.047 98.5234 102.976 98.468 104.871 98.468C111.106 98.468 116.939 99.0737 122.242 100.233C120.264 124.935 108.662 128.946 98.4405 129.507Z"/></svg>
+          <span>
+            <span class="place__name"><span>Threads</span></span>
+            <span class="place__desc">日々心に浮かんだことや<wbr>気付き、<wbr>頂いた質問への答えを<wbr>文章で綴っています。</span>
+          </span>
+          <svg class="place__go" width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M5.5 11.4c3.6-.3 7.4-.2 10.6 0M12.4 7.2c1.4 1.5 2.7 2.8 3.9 4.1-1.2 1.3-2.5 2.6-3.8 3.9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </li>
+      <li class="rv">
+        <a class="place" href="https://www.tiktok.com/@kaneshun._.medfit" target="_blank" rel="noopener">
+          <svg class="ico" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#000"/><g fill="none" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"><path d="M18.7 9.4v13.2a3.7 3.7 0 1 1-3.7-3.7M18.7 9.4c.5 2.7 2.4 4.4 5.1 4.7" stroke="#25F4EE" transform="translate(-.9 -.9)"/><path d="M18.7 9.4v13.2a3.7 3.7 0 1 1-3.7-3.7M18.7 9.4c.5 2.7 2.4 4.4 5.1 4.7" stroke="#FE2C55" transform="translate(.9 .9)"/><path d="M18.7 9.4v13.2a3.7 3.7 0 1 1-3.7-3.7M18.7 9.4c.5 2.7 2.4 4.4 5.1 4.7" stroke="#fff"/></g></svg>
+          <span>
+            <span class="place__name"><span>TikTok</span></span>
+            <span class="place__desc">リール動画だけを<wbr>まとめて<wbr>ご覧になりたい方は<wbr>こちらです。</span>
+          </span>
+          <svg class="place__go" width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M5.5 11.4c3.6-.3 7.4-.2 10.6 0M12.4 7.2c1.4 1.5 2.7 2.8 3.9 4.1-1.2 1.3-2.5 2.6-3.8 3.9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </li>
+      <li class="rv">
+        <a class="place" href="https://mond.how/kaneshun" target="_blank" rel="noopener">
+          <svg class="ico" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#FF7A00"/><path d="M9 11.5c0-1.4 1.1-2.5 2.5-2.5h13c1.4 0 2.5 1.1 2.5 2.5v9c0 1.4-1.1 2.5-2.5 2.5H17l-4.6 3.8V23h-.9C10.1 23 9 21.9 9 20.5z" fill="#fff"/><path d="M15.9 13.6c.3-1.3 1.3-2 2.4-2 1.4 0 2.4.9 2.4 2.1 0 1.8-2.3 1.9-2.3 3.4" fill="none" stroke="#FF7A00" stroke-width="1.7" stroke-linecap="round"/><circle cx="18.4" cy="19.6" r="1.05" fill="#FF7A00"/></svg>
+          <span>
+            <span class="place__name"><span>質問箱</span></span>
+            <span class="place__desc">匿名で何でもご質問いただけます。<br>勉強・筋トレ・医学部のことなど<wbr>お気軽にどうぞ。</span>
+          </span>
+          <svg class="place__go" width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M5.5 11.4c3.6-.3 7.4-.2 10.6 0M12.4 7.2c1.4 1.5 2.7 2.8 3.9 4.1-1.2 1.3-2.5 2.6-3.8 3.9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </li>
+    </ul>
+  </section>
+
+  <section class="sec" aria-labelledby="t-work">
+    <h2 id="t-work" class="rv">お仕事のご依頼・<wbr>お問い合わせ</h2>
+    <p class="rv">各種SNSのDMまたは以下のメールにて承っています。</p>
+    <div class="work rv">
+      <a href="mailto:kaneshun.med@gmail.com">
+        <svg class="ico" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#00489D"/><path d="M9.5 12.5h17v11h-17z M9.8 12.9l8.2 6.4 8.2-6.4" fill="none" stroke="#fff" stroke-width="1.9" stroke-linejoin="round"/></svg>
+        <span><b>メール</b><small>kaneshun.med@gmail.com</small></span>
+        <svg class="place__go" width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M5.5 11.4c3.6-.3 7.4-.2 10.6 0M12.4 7.2c1.4 1.5 2.7 2.8 3.9 4.1-1.2 1.3-2.5 2.6-3.8 3.9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <footer class="foot rv">
+    <p>※医学生であり<wbr>医師ではありません。<wbr>発信内容は<wbr>自身の経験に基づくもので、<wbr>診断や治療の<wbr>助言ではありません。</p>
+    <p>© 2026 かねしゅん</p>
+  </footer>
+
+</main>
+<script>
+{
+  const album = document.getElementById('album');
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let busy = false, timer = null;
+  const next = () => {
+    if (busy || album.children.length < 2) return;
+    busy = true;
+    const top = album.lastElementChild;
+    top.classList.add('out');
+    setTimeout(() => {
+      top.classList.add('notrans');
+      top.classList.remove('out');
+      album.prepend(top);
+      void top.offsetWidth;
+      top.classList.remove('notrans');
+      busy = false;
+    }, 520);
+  };
+  const start = () => { if (!reduce && !timer) timer = setInterval(next, 3000); };
+  const stop = () => { clearInterval(timer); timer = null; };
+  album.addEventListener('click', () => { next(); stop(); start(); });
+  document.addEventListener('visibilitychange', () => { document.hidden ? stop() : start(); });
+  setTimeout(start, reduce ? 0 : 3800);
+
+  // 文字を1字ずつ span に分ける（<wbr> の位置以外では改行しない）
+  document.querySelectorAll('[data-split]').forEach(el => {
+    el.setAttribute('aria-label', el.textContent);
+    let i = 0;
+    [...el.childNodes].forEach(n => {
+      if (n.nodeType !== 3 || !n.textContent.trim()) return;
+      const w = document.createElement('span');
+      w.className = 'w'; w.setAttribute('aria-hidden', 'true');
+      [...n.textContent].forEach(c => {
+        const ch = document.createElement('span');
+        ch.className = 'ch'; ch.textContent = c; ch.style.setProperty('--i', i++);
+        w.append(ch);
+      });
+      n.replaceWith(w);
+    });
+  });
+  // 並んだブロックは少しずつ遅らせて降ろす
+  document.querySelectorAll('.prof, .places').forEach(list => {
+    list.querySelectorAll(':scope > .rv').forEach((li, i) => li.style.setProperty('--i', i * 1.2));
+  });
+  const targets = document.querySelectorAll('[data-split], .rv, .name');
+  if (reduce || !('IntersectionObserver' in window)) {
+    targets.forEach(el => el.classList.add('is-in'));
+  } else {
+    const io = new IntersectionObserver(es => es.forEach(e => {
+      if (!e.isIntersecting) return;
+      e.target.classList.add('is-in'); io.unobserve(e.target);
+      setTimeout(() => e.target.classList.add('done'), 4200);
+    }), { rootMargin: '0px 0px -8% 0px', threshold: .15 });
+    targets.forEach(el => io.observe(el));
+  }
+}
+</script>
+</body>
+</html>
